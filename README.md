@@ -1,6 +1,6 @@
 # Lista de la Compra — React
 
-Aplicación de prueba ASIGNACION #3 - Lista de Compra (React) de Programación Web
+Prototipo funcional del PROYECTO FINAL - Diseño Centralizado al Usuario
 
 ## Tecnologías:
 
@@ -18,7 +18,7 @@ Aplicación de prueba ASIGNACION #3 - Lista de Compra (React) de Programación W
 ## Instalación y ejecución:
 
 1. Descomprime el archivo ZIP.
-2. Abrir una terminal dentro de la carpeta `ASIGNACION 3 - LISTA DE COMPRA - REACT`
+2. Abrir una terminal dentro de la carpeta `ListaCompras-PROYECTO_FINAL`
 3. Instalar las dependencias:
 
 ```bash
@@ -42,7 +42,7 @@ npm run build
 ## Estructura del proyecto:
 
 ```
-ASIGNACION 3 - LISTA DE COMPRA - REACT/
+ListaCompras-PROYECTO_FINAL/
 ├── index.html
 ├── package.json
 ├── vite.config.js
